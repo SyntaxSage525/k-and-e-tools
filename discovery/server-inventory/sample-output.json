@@ -1,0 +1,71 @@
+{
+  "CollectionDate": "2026-02-04 12:30:45",
+  "ComputerName": "YOURCOMPANY-DC01",
+  "System": {
+    "Hostname": "YOURCOMPANY-DC01",
+    "Domain": "yourcompany.local",
+    "Manufacturer": "Dell Inc.",
+    "Model": "PowerEdge R640",
+    "OSName": "Microsoft Windows Server 2022 Standard",
+    "OSVersion": "10.0.20348",
+    "OSBuild": "20348",
+    "InstallDate": "2023-06-15T14:30:00",
+    "LastBoot": "2026-01-28T03:15:22",
+    "SerialNumber": "ABC1234XYZ"
+  },
+  "Hardware": {
+    "Processor": "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz",
+    "Cores": 8,
+    "LogicalProcessors": 16,
+    "TotalMemoryGB": 64.0,
+    "IsVirtual": false
+  },
+  "Network": {
+    "Adapters": [
+      {
+        "Description": "Broadcom NetXtreme Gigabit Ethernet",
+        "IPAddress": ["192.168.1.10", "fe80::1234:5678:abcd:ef01"],
+        "SubnetMask": ["255.255.255.0"],
+        "Gateway": ["192.168.1.1"],
+        "DNS": ["192.168.1.10", "192.168.1.11"],
+        "DHCP": false,
+        "MACAddress": "00:1A:2B:3C:4D:5E"
+      }
+    ]
+  },
+  "Storage": {
+    "Volumes": [
+      {
+        "Drive": "C:",
+        "Label": "System",
+        "SizeGB": 237.0,
+        "FreeGB": 142.5,
+        "PercentFree": 60.1
+      },
+      {
+        "Drive": "D:",
+        "Label": "Data",
+        "SizeGB": 500.0,
+        "FreeGB": 320.0,
+        "PercentFree": 64.0
+      }
+    ]
+  },
+  "Services": [
+    {"Name": "ADWS", "DisplayName": "Active Directory Web Services", "StartMode": "Auto", "State": "Running"},
+    {"Name": "DNS", "DisplayName": "DNS Server", "StartMode": "Auto", "State": "Running"},
+    {"Name": "Netlogon", "DisplayName": "Netlogon", "StartMode": "Auto", "State": "Running"},
+    {"Name": "DFSR", "DisplayName": "DFS Replication", "StartMode": "Auto", "State": "Running"}
+  ],
+  "WindowsFeatures": [
+    {"Name": "AD-Domain-Services", "DisplayName": "Active Directory Domain Services"},
+    {"Name": "DNS", "DisplayName": "DNS Server"},
+    {"Name": "GPMC", "DisplayName": "Group Policy Management"},
+    {"Name": "RSAT-AD-Tools", "DisplayName": "AD DS Tools"}
+  ],
+  "LocalAdmins": [
+    {"Name": "YOURCOMPANY\\Domain Admins", "ObjectClass": "Group"},
+    {"Name": "YOURCOMPANY\\IT-ServerAdmins", "ObjectClass": "Group"},
+    {"Name": "YOURCOMPANY-DC01\\Administrator", "ObjectClass": "User"}
+  ]
+}
